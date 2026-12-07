@@ -10,7 +10,7 @@ This fork is the latest development branch of RMT, version 1.36.
 It is the continuation of the original version 1.28 of RMT by Štěrba and the version 1.34 of RMT by Vin Samuel.
 
 The following versions are available for download:
-- [Latest daily build of 1.36 (constantly updated)](https://github.com/peterdell/RASTER-Music-Tracker/releases)
+- [Latest daily build of 1.38 (constantly updated)](https://github.com/peterdell/RASTER-Music-Tracker/releases)
 - [Stable version 1.34 (2023-03-10)](https://www.wudsn.com/productions/windows/rastermusictracker/rmt134.00-stable.zip)
 - [Stable version 1.28 (2009-05-19)](https://www.wudsn.com/productions/windows/rastermusictracker/rmt128.zip)
 
